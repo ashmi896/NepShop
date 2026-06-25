@@ -1,0 +1,21 @@
+# Node Modules
+backend/node_modules/
+frontend/node_modules/
+
+# Environment Variables
+backend/.env
+frontend/.env
+
+# Build Files
+frontend/dist/
+frontend/build/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
